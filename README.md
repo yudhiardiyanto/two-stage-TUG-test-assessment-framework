@@ -1,6 +1,5 @@
 # Two-Stage Multimodal Timed Up and Go (TUG) Assessment Framework
 
-**Repository:** [TUGT-CONTEXTAWARE-CNN-BiLSTM](https://github.com/yudhiardiyanto/TUGT-CONTEXTAWARE-CNN-BiLSTM)
 
 ## Overview
 
